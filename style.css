@@ -1,0 +1,135 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  font-family: 'Times New Roman', serif;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+/* 1. Sayfa */
+.page1 {
+  background: url('ahlar köprüsü.png') no-repeat center center/cover;
+  position: relative;
+}
+
+.page1 .overlay {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(6px);
+}
+
+.page1 .content {
+  position: relative;
+  color: black;
+  z-index: 2;
+}
+
+.page1 h1 {
+  font-size: 2.5em;
+  font-weight: bold;
+  font-style: italic;
+}
+
+.page1 .invitation {
+  margin-top: 20px;
+  font-size: 1.2em;
+  font-style: italic;
+}
+
+.scroll-text {
+  position: absolute;
+  bottom: 10px;
+  font-size: 0.9em;
+  font-family: Calibri, sans-serif;
+  color: black;
+}
+
+/* 2. Sayfa */
+.page2 {
+  background-color: #e6f9e6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.info-box {
+  background: rgba(255, 255, 255, 0.8);
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 400px;
+}
+
+.map-btn {
+  display: inline-block;
+  background-color: green;
+  color: white;
+  padding: 10px 20px;
+  margin-top: 10px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+/* 3. Sayfa */
+.page3 {
+  background: url('İSTEME.jpg') no-repeat center center/cover;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  padding: 30px;
+}
+
+.form-container {
+  background: rgba(255, 255, 255, 0.85);
+  padding: 20px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 350px;
+}
+
+.form-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form-container input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: 100%;
+}
+
+.form-container button {
+  padding: 10px;
+  background-color: green;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Teşekkür Sayfası */
+.thankyou {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: #f0fff0;
+  font-size: 1.5em;
+}
